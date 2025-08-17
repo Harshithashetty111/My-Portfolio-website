@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshitha | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo"> Harshitha T</div>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Hi, I’m <span id="typing"></span></h1>
+    <p>Passionate CSE Student 💻 | Building skills in Java, SQL, and Web Technologies</p>
+    <a href="projects.html" class="btn">See My Projects</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Harshitha | Portfolio</p>
+  </footer>
+
+  <script>
+    // Typing Effect
+    const text = "Harshitha T";
+    let i = 0;
+    function typingEffect() {
+      if (i < text.length) {
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typingEffect, 150);
+      }
+    }
+    typingEffect();
+  </script>
+</body>
+</html>
